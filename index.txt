@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hello
+=======
+Good morning
+>>>>>>> bae7fdc (program5)
